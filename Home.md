@@ -31,11 +31,17 @@ Output:
 
 **Code:**
 Here, I have created a text file and given data ‘python course and deep learning course’.
-I have opened a text file in read mode, created an empty dictionary and split the data.
+I have opened a text file in read and wrrite mode, created an empty dictionary and split the data.
 If the spiltted word doesn’t exist in keys of dict, I am storing value as 1 if word exists I am increasing the count.
+And, writing the output back into the file and closing it.
 
+![](https://github.com/HarikaGurram/Python_ICP2/blob/master/wordcount_code.PNG)
 
 **Output:**
 
- 
+![](https://github.com/HarikaGurram/Python_ICP2/blob/master/wordcount_outputruntime.PNG)
 
+![](https://github.com/HarikaGurram/Python_ICP2/blob/master/wordcount_output.PNG)
+
+
+ 
